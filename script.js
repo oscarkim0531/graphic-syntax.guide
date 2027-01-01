@@ -1,4 +1,4 @@
-// Use the portfolio font kit in local previews and on the protected guide.
+// Use the portfolio font kit in local previews and on the public guide.
 if (location.origin === 'https://graphic-syntax.com' ||
     location.protocol === 'file:' || ['localhost', '127.0.0.1'].includes(location.hostname)) {
   const kit = document.createElement('script');
