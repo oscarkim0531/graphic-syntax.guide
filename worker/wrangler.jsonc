@@ -6,11 +6,27 @@
   "preview_urls": false,
   "routes": [
     {
+      "pattern": "graphic-syntax.com/design-guide",
+      "zone_name": "graphic-syntax.com"
+    },
+    {
+      "pattern": "graphic-syntax.com/design-guide/*",
+      "zone_name": "graphic-syntax.com"
+    },
+    {
       "pattern": "graphic-syntax.com/secure",
       "zone_name": "graphic-syntax.com"
     },
     {
-      "pattern": "graphic-syntax.com/secure/*",
+      "pattern": "graphic-syntax.com/secure/",
+      "zone_name": "graphic-syntax.com"
+    },
+    {
+      "pattern": "graphic-syntax.com/secure/design-guide",
+      "zone_name": "graphic-syntax.com"
+    },
+    {
+      "pattern": "graphic-syntax.com/secure/design-guide/*",
       "zone_name": "graphic-syntax.com"
     }
   ],

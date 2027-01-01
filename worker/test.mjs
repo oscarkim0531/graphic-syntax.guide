@@ -2,7 +2,7 @@ import "./build.mjs";
 import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 const worker=(await import("./dist/worker.mjs")).default;
-const guide='/secure/design-guide/';
+const guide='/design-guide/';
 const get=(path,method="GET")=>worker.fetch(new Request("https://graphic-syntax.com"+path,{method}));
 for(const name of ["","index.html","style.css","script.js","GRAPHIC-SYNTAX.md"]){
   const r=get(guide+name);
@@ -14,3 +14,4 @@ for(const path of ["/","/secure/login","/secure/logout","/secure/other/",guide+"
 assert.equal(get("/secure/login","POST").status,405);
 assert.equal(get(guide,"HEAD").body,null);
 console.log("Public guide tests passed");
+assert.equal(get("/secure/design-guide/").headers.get("location"),"https://graphic-syntax.com/design-guide/");

@@ -1,5 +1,5 @@
 const base = "https://graphic-syntax.com";
-const guide = "/secure/design-guide/";
+const guide = "/design-guide/";
 const headers = {
   "Cache-Control":"no-cache",
   "X-Robots-Tag":"noindex, nofollow, noarchive",
@@ -23,6 +23,8 @@ export default {
     if (url.host !== "graphic-syntax.com") return new Response(null, {status:404});
     if (!["GET","HEAD"].includes(request.method)) return new Response(null, {status:405});
     if (["/secure","/secure/",guide.slice(0,-1)].includes(path)) return Response.redirect(base + guide,302);
+    if (path === "/secure/design-guide") return Response.redirect(base+guide,302);
+    if (path.startsWith("/secure/design-guide/")) return Response.redirect(base+path.slice("/secure".length)+url.search,302);
     const file = files[path === guide ? guide+"index.html" : path];
     if (!file) return new Response(null, {status:404});
     if (url.protocol !== "https:") return Response.redirect(base+path,308);

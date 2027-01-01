@@ -1,6 +1,6 @@
 # Graphic Syntax · Design Guide
 
-[공개 가이드](https://graphic-syntax.com/secure/design-guide/) · [배포 기록](https://github.com/oscarkim0531/graphic-syntax.guide/actions/workflows/deploy.yml)
+[공개 가이드](https://graphic-syntax.com/design-guide/) · [배포 기록](https://github.com/oscarkim0531/graphic-syntax.guide/actions/workflows/deploy.yml)
 
 ## 가이드 수정
 
