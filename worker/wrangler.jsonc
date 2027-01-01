@@ -1,0 +1,15 @@
+{
+  "name": "graphic-syntax-secure",
+  "main": "dist/worker.mjs",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "graphic-syntax.com/secure", "zone_name": "graphic-syntax.com" },
+    { "pattern": "graphic-syntax.com/secure/*", "zone_name": "graphic-syntax.com" }
+  ],
+  "ratelimits": [
+    { "name": "ATTEMPTS", "namespace_id": "5312027", "simple": { "limit": 10, "period": 60 } }
+  ],
+  "build": { "command": "node build.mjs" }
+}
