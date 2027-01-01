@@ -13,4 +13,4 @@
 - 배포 설정과 서버 코드는 worker/에서 관리한다. 새 파일을 제공하려면 worker/build.mjs의 허용 목록과 접근 테스트를 함께 수정한다.
 - GitHub Actions의 저장소 변수 CLOUDFLARE_ACCOUNT_ID와 비밀값 CLOUDFLARE_API_TOKEN을 사용한다. 토큰은 해당 Cloudflare 계정과 graphic-syntax.com 영역으로 제한한다.
 - 가이드는 로그인 없이 공개한다. 배포용 토큰은 소스나 문서에 기록하지 않는다.
-- 저장소는 비공개로 유지하며 GitHub Pages는 켜지 않는다. 공개 포트폴리오 배포와 별개다.
+- 저장소는 공개로 유지하며 GitHub Pages는 켜지 않는다. 공개 포트폴리오 배포와 별개다.
