@@ -1,5 +1,6 @@
-// The private gateway restricts scripts to the same origin. Load the portfolio kit for local review only.
-if (['file:', 'http:'].includes(location.protocol) && ['', 'localhost', '127.0.0.1'].includes(location.hostname)) {
+// Use the portfolio font kit in local previews and on the protected guide.
+if (location.origin === 'https://graphic-syntax.com' ||
+    location.protocol === 'file:' || ['localhost', '127.0.0.1'].includes(location.hostname)) {
   const kit = document.createElement('script');
   kit.src = 'https://use.typekit.net/tvl7hkg.js';
   kit.onload = () => window.Typekit?.load({kitId:'tvl7hkg', async:true});
