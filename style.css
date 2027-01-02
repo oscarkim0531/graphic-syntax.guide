@@ -109,3 +109,20 @@ footer {border-top:1px solid var(--line);padding-block:var(--xl);gap:var(--sm);f
 }
 @media(max-width:22rem){.links b {display:none}}
 @media print {body,.shell,main{display:block;height:auto;overflow:visible}header,aside,footer{display:none}dl>div{break-inside:avoid}}
+
+.anatomy { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--xl) var(--lg) }
+.anatomy a { display:grid; grid-template-columns:1fr auto; gap:var(--sm); font-size:var(--ui); align-items:baseline }
+.anatomy img { grid-column:1/-1; width:100%; height:auto; border:1px solid var(--line-soft) }
+.anatomy small { color:var(--muted); font-size:inherit }
+@container (width < 36rem) { .anatomy { grid-template-columns:1fr } }
+#viewer { margin:auto; padding:0; border:none; width:96vw; max-width:none; height:94dvh; max-height:none; background:var(--paper); color:var(--ink) }
+#viewer[open] { display:grid; grid-template-rows:auto minmax(0,1fr) }
+#viewer::backdrop { background:rgb(0 0 0 / .55) }
+.controls { display:flex; align-items:center; font-size:var(--ui); padding:var(--xs) var(--md); border-bottom:1px solid var(--line-soft) }
+.controls strong { margin-right:auto; font-weight:500 }
+.controls button { min-width:2.75rem; min-height:2.75rem; padding:0 var(--sm); white-space:nowrap }
+.controls button:hover { background:var(--paper-deep) }
+.canvas { overflow:auto; overscroll-behavior:contain; background:var(--paper-deep); display:flex }
+.canvas img { flex:none; margin:auto; max-width:none; height:auto; cursor:zoom-in }
+.canvas img.original { cursor:zoom-out }
+@media(max-width:36rem) { .controls { flex-wrap:wrap } .controls strong { width:100% } .controls button:last-child { margin-left:auto } }

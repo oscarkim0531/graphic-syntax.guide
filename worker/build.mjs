@@ -10,3 +10,9 @@ for (const [name, type] of Object.entries({
 }
 mkdirSync("dist", {recursive:true});
 writeFileSync("dist/worker.mjs", "const files = " + JSON.stringify(files) + ";\n" + readFileSync("handler.mjs","utf8"), {mode:0o600});
+
+const output = "dist/public/design-guide/anatomy";
+mkdirSync(output, {recursive:true});
+for (const name of ["01-Home.png","02-Works.png","03-About.png","04-Project-detail.png"]) {
+  writeFileSync(output + "/" + name, readFileSync("../anatomy/" + name));
+}

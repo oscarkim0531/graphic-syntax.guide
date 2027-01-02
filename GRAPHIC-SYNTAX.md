@@ -328,7 +328,16 @@ Oscar Kim
 
 이메일은 선택하고 복사할 수 있는 일반 텍스트로 둔다. Instagram은 계정명에 실제 프로필을 연결한다.
 
-## 10 Review — 수정과 검수
+## 10 Website Anatomy — 화면 구성 명칭
+
+화면에서 위치를 짚을 때는 페이지 이름과 표시된 영역 이름을 함께 쓴다.
+
+- [Home](https://graphic-syntax.com/design-guide/anatomy/01-Home.png)
+- [Works](https://graphic-syntax.com/design-guide/anatomy/02-Works.png)
+- [About](https://graphic-syntax.com/design-guide/anatomy/03-About.png)
+- [Project Detail · STRATUM](https://graphic-syntax.com/design-guide/anatomy/04-Project-detail.png)
+
+## 11 Review — 수정과 검수
 
 수정할 때는 같은 역할을 하는 화면부터 함께 확인한다. 예외가 한 작품에만 필요하면 그 작품의 설정 안에서 처리한다.
 

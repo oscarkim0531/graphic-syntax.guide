@@ -14,7 +14,7 @@
 <div class="links"><span>Graphic Design &amp; Visual Studies</span><b>Design Guide</b><a href="https://graphic-syntax.com/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a></div></div></header>
 <div class="grid shell">
 <aside><button aria-expanded="false" aria-controls="index">Contents</button>
-<nav id="index" aria-label="목차"><div class="caption">Contents <span>10</span></div>
+<nav id="index" aria-label="목차"><div class="caption">Contents <span>11</span></div>
 <a href="#overview"><span>01</span>Overview</a>
 <a href="#wordmark"><span>02</span>Wordmark</a>
 <a href="#typography"><span>03</span>Typography</a>
@@ -24,7 +24,8 @@
 <a href="#home"><span>07</span>Home</a>
 <a href="#works"><span>08</span>Works</a>
 <a href="#about"><span>09</span>About</a>
-<a href="#review"><span>10</span>Review</a>
+<a href="#website-anatomy"><span>10</span>Website Anatomy</a>
+<a href="#review"><span>11</span>Review</a>
 </nav>
 <a class="download" href="./GRAPHIC-SYNTAX.md" download>Markdown ↓</a></aside>
 <main id="top" tabindex="-1"><h1>Design Guide</h1>
@@ -95,7 +96,13 @@
 <div><dt>Tools</dt><dd><p class="example">아이콘과 활용 설명</p><p>평상시에는 아이콘만 표시한다. 마우스를 올리거나 키보드로 이동하면 위쪽 회색 말풍선에 실제 용도를 쓴다. 프로그램명은 접근 가능한 이름으로 남기고 숙련도 표시는 생략한다.</p></dd></div>
 <div><dt>Contact</dt><dd><p class="example">연락처</p><p>이메일은 선택하고 복사할 수 있는 일반 텍스트로 둔다. Instagram은 계정명에 실제 프로필을 연결한다.</p></dd></div>
 </dl></section>
-<section id="review" tabindex="-1"><h2><small>10</small>Review<span>수정과 검수</span></h2><p>수정할 때는 같은 역할을 하는 화면부터 함께 확인한다. 예외가 한 작품에만 필요하면 그 작품의 설정 안에서 처리한다.</p><dl>
+<section id="website-anatomy" tabindex="-1"><h2><small>10</small>Website Anatomy<span>화면 구성 명칭</span></h2><p>화면에서 위치를 짚을 때는 페이지 이름과 표시된 영역 이름을 함께 쓴다. 이미지를 열고 자세히 볼 지점을 누르면 원본 크기로 확대된다.</p><div class="anatomy">
+<a href="./anatomy/01-Home.png"><img loading="lazy" width="3288" height="1824" src="./anatomy/01-Home.png" alt="워드마크와 한영 소개 문단 영역 명칭"><span>Home</span><small>확대 ↗</small></a>
+<a href="./anatomy/02-Works.png"><img loading="lazy" width="3288" height="1824" src="./anatomy/02-Works.png" alt="카테고리와 작업 목록 영역 명칭"><span>Works</span><small>확대 ↗</small></a>
+<a href="./anatomy/03-About.png"><img loading="lazy" width="3288" height="2537" src="./anatomy/03-About.png" alt="왼쪽 목차와 프로필, CV, 연락처 영역 명칭"><span>About</span><small>확대 ↗</small></a>
+<a href="./anatomy/04-Project-detail.png"><img loading="lazy" width="3288" height="2661" src="./anatomy/04-Project-detail.png" alt="STRATUM 작업 정보와 이미지 영역 명칭"><span>Project Detail · STRATUM</span><small>확대 ↗</small></a>
+</div></section>
+<section id="review" tabindex="-1"><h2><small>11</small>Review<span>수정과 검수</span></h2><p>수정할 때는 같은 역할을 하는 화면부터 함께 확인한다. 예외가 한 작품에만 필요하면 그 작품의 설정 안에서 처리한다.</p><dl>
 <div><dt>01</dt><dd><p class="example">수정 범위</p><p>공통 값은 style.css의 :root, About 전용 규칙은 about/cv.css, 프로젝트 정보는 script.js에서 확인한다. 공통 문서 구조는 _build/site.cjs에서 고치고 node _build/site.cjs로 다시 생성한다.</p></dd></div>
 <div><dt>02</dt><dd><p class="example">글자와 여백</p><p>한영 혼용, 숫자 폭, 긴 제목, 행의 첫 줄을 확인한다. 웹폰트가 로드된 뒤와 대체 서체로 보일 때 모두 읽을 수 있어야 한다.</p></dd></div>
 <div><dt>03</dt><dd><p class="example">화면 크기</p><p>320·390·768·1440·2560px에서 확인한다. 58rem 전후의 메뉴와 49·40·36·32rem 전후의 본문 열 변화를 따로 점검한다.</p></dd></div>
@@ -103,4 +110,7 @@
 <div><dt>05</dt><dd><p class="example">공개 범위</p><p>공개 메뉴에는 Home, Works, About만 둔다. 가이드와 Markdown은 주소를 아는 누구나 열 수 있으며 포트폴리오 메뉴에는 표시하지 않는다. 변경한 규칙은 가이드 본문과 Markdown에 함께 기록한다.</p></dd></div>
 </dl></section>
 <footer><a href="#top">Back to top ↑</a><a href="./GRAPHIC-SYNTAX.md" download>Markdown ↓</a></footer></main>
-</div></body></html>
+</div><dialog id="viewer" aria-labelledby="image-title">
+<div class="controls"><strong id="image-title"></strong><button aria-label="축소">−</button><button>화면 맞춤</button><button aria-label="확대">+</button><button>닫기 ×</button></div>
+<div class="canvas" tabindex="0"><img alt=""></div>
+</dialog></body></html>
